@@ -1,0 +1,140 @@
+.header {
+  background-color: white;
+  width: 100vw;
+  /* box-shadow: 0px 5px 40px #eef0f7; */
+  border-bottom: 1px solid rgba(128, 128, 128, 0.63);
+  padding: 10px 0;
+  position: fixed;
+  z-index: 1000;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  height: 60px;
+}
+
+.nav ul.menu {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+ul.menu > li {
+  position: relative;
+  margin: 0 15px;
+  cursor: pointer;
+}
+
+ul.menu > li > a {
+  text-decoration: none;
+  color: #00264d;
+  font-weight: bold;
+  padding: 10px;
+  cursor: pointer;
+}
+
+ul.menu li:hover ul {
+  display: block;
+}
+
+ul.menu li ul {
+  display: none;
+  position: absolute;
+  background-color: white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  top: 100%;
+  left: 0;
+  padding: 10px 0px;
+  list-style: none;
+  min-width: 190px;
+  z-index: 999;
+}
+
+ul.menu li ul li a {
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+  color: #003366;
+}
+
+ul.menu li ul li a:hover {
+  background-color: #f0f0f0;
+}
+
+/* *==================================== */
+
+.contacto {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.telefono-btn {
+  background-color: #00c8d7;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 5px 15px rgba(0, 200, 215, 0.3);
+  transition: background 0.3s;
+}
+
+.telefono-btn:hover {
+  background-color: #00acc1;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 999;
+  overflow: hidden;
+  padding: 20px;
+}
+
+.whatsapp-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #25d366;
+  color: white;
+  width: 60px;
+  height: 60px;
+  font-size: 30px;
+  border-radius: 50%;
+  text-decoration: none;
+  overflow: hidden;
+  transition: transform 0.3s ease-in-out;
+}
+
+.whatsapp-btn:hover {
+  background-color: #1ebc59;
+  transform: scale(1.05);
+}
+
+.registrate {
+  position: fixed;
+  bottom: 100px;
+  right: 20px;
+  z-index: 999;
+  overflow: hidden;
+  padding: 20px;
+}
